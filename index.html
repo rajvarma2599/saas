@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaaS Analytics Dashboard</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Modern Header with Glassmorphism -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="logo-icon">📊</div>
+                    <h1 class="logo-text">AnalyticsPro</h1>
+                </div>
+                <nav class="nav">
+                    <ul>
+                        <li><a href="#" class="nav-link active" data-section="dashboard">Dashboard</a></li>
+                        <li><a href="charts.html" class="nav-link" data-section="charts">Charts</a></li>
+                        <li><a href="#" class="nav-link" data-section="reports">Reports</a></li>
+                        <li><a href="#" class="nav-link" data-section="settings">Settings</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <button class="theme-toggle" aria-label="Toggle theme">🌙</button>
+                    <div class="user-profile">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMiAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMTYiIGN5PSIxNiIgcj0iMTYiIGZpbGw9IiNFNUU3RUIiLz4KPHBhdGggZD0iTTE2IDE2QzE4LjIxIDE2IDIwIDE0LjIxIDIwIDEyQzIwIDEwLjM5IDE4LjIxIDggMTYgOEMxMy43OSA4IDEyIDEwLjM5IDEyIDEyQzEyIDE0LjIxIDEzLjc5IDE2IDE2IDE2Wk0xNiAyMEMxMy4xMzggMjAgMTAgMTYuODYyIDEwIDEzQzEwIDEwLjc5NSAxMi4yNDMgOCA4LjUgOEM4LjUgOCAxNiA4IDE2IDhDMTYuODYyIDggMTkgMTAuNzM4IDE5IDEzQzE5IDE2Ljg2MiAxNi44NjIgMjAgMTYgMjBaIiBmaWxsPSIjNkI3MjgwIi8+Cjwvc3ZnPgo=" alt="User" class="user-avatar">
+                        <span class="user-name">John Doe</span>
+                    </div>
+                    <button class="menu-toggle" aria-label="Toggle menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Modern Sidebar -->
+        <aside class="sidebar">
+            <nav class="sidebar-nav">
+                <ul>
+                    <li>
+                        <a href="#" class="sidebar-link active" data-section="overview">
+                            <span class="icon">🏠</span>
+                            <span class="text">Overview</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="sidebar-link" data-section="analytics">
+                            <span class="icon">📈</span>
+                            <span class="text">Analytics</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="sidebar-link" data-section="users">
+                            <span class="icon">👥</span>
+                            <span class="text">Users</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="sidebar-link" data-section="revenue">
+                            <span class="icon">💰</span>
+                            <span class="text">Revenue</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="sidebar-link" data-section="performance">
+                            <span class="icon">⚡</span>
+                            <span class="text">Performance</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Welcome Section -->
+            <section class="welcome-section">
+                <div class="welcome-content">
+                    <h2>Welcome back, John! 👋</h2>
+                    <p>Here's what's happening with your analytics today.</p>
+                    <div class="date-selector">
+                        <button class="date-btn active">Today</button>
+                        <button class="date-btn">This Week</button>
+                        <button class="date-btn">This Month</button>
+                        <button class="date-btn">This Year</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Metrics Grid -->
+            <section class="metrics-section">
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <div class="card-header">
+                            <h3>Total Users</h3>
+                            <div class="card-icon">👥</div>
+                        </div>
+                        <div class="metric-value">12,345</div>
+                        <div class="metric-change positive">
+                            <span class="change-icon">↗</span>
+                            <span class="change-value">+5.2%</span>
+                            <span class="change-text">vs last month</span>
+                        </div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="card-header">
+                            <h3>Revenue</h3>
+                            <div class="card-icon">💰</div>
+                        </div>
+                        <div class="metric-value">$45,678</div>
+                        <div class="metric-change positive">
+                            <span class="change-icon">↗</span>
+                            <span class="change-value">+12.8%</span>
+                            <span class="change-text">vs last month</span>
+                        </div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="card-header">
+                            <h3>Conversion Rate</h3>
+                            <div class="card-icon">🎯</div>
+                        </div>
+                        <div class="metric-value">3.24%</div>
+                        <div class="metric-change negative">
+                            <span class="change-icon">↘</span>
+                            <span class="change-value">-0.5%</span>
+                            <span class="change-text">vs last month</span>
+                        </div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="card-header">
+                            <h3>Active Sessions</h3>
+                            <div class="card-icon">⚡</div>
+                        </div>
+                        <div class="metric-value">1,234</div>
+                        <div class="metric-change positive">
+                            <span class="change-icon">↗</span>
+                            <span class="change-value">+8.1%</span>
+                            <span class="change-text">vs last month</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+
+            <!-- Workflow Section -->
+            <section class="workflow-section">
+                <div class="section-header">
+                    <h2>User Workflow Optimization</h2>
+                    <p>Streamline your data analysis process</p>
+                </div>
+                <div class="workflow-steps">
+                    <div class="step-card" data-step="1">
+                        <div class="step-icon">📥</div>
+                        <div class="step-content">
+                            <h4>Data Import</h4>
+                            <p>Upload and process your data sources with our intelligent import system</p>
+                        </div>
+                        <div class="step-arrow">→</div>
+                    </div>
+                    <div class="step-card" data-step="2">
+                        <div class="step-icon">🔍</div>
+                        <div class="step-content">
+                            <h4>Smart Analysis</h4>
+                            <p>Run automated analytics and gain AI-powered insights</p>
+                        </div>
+                        <div class="step-arrow">→</div>
+                    </div>
+                    <div class="step-card" data-step="3">
+                        <div class="step-icon">📊</div>
+                        <div class="step-content">
+                            <h4>Visualization</h4>
+                            <p>Create stunning, interactive dashboards and reports</p>
+                        </div>
+                        <div class="step-arrow">→</div>
+                    </div>
+                    <div class="step-card" data-step="4">
+                        <div class="step-icon">📤</div>
+                        <div class="step-content">
+                            <h4>Share & Collaborate</h4>
+                            <p>Export and share insights with your team and stakeholders</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
